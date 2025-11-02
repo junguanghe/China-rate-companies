@@ -1,0 +1,103 @@
+[
+  {
+    "name": "阿里巴巴",
+    "description": "全球领先的电子商务、云计算和数字媒体技术公司",
+    "logo_url": ""
+  },
+  {
+    "name": "腾讯",
+    "description": "中国领先的互联网增值服务提供商",
+    "logo_url": ""
+  },
+  {
+    "name": "字节跳动",
+    "description": "全球移动互联网平台，旗下有抖音、TikTok等产品",
+    "logo_url": ""
+  },
+  {
+    "name": "华为",
+    "description": "全球领先的信息与通信技术解决方案供应商",
+    "logo_url": ""
+  },
+  {
+    "name": "美团",
+    "description": "中国领先的生活服务电子商务平台",
+    "logo_url": ""
+  },
+  {
+    "name": "京东",
+    "description": "中国领先的技术驱动型电商和零售基础设施服务商",
+    "logo_url": ""
+  },
+  {
+    "name": "滴滴出行",
+    "description": "全球领先的一站式多元化出行平台",
+    "logo_url": ""
+  },
+  {
+    "name": "百度",
+    "description": "全球最大的中文搜索引擎和AI公司",
+    "logo_url": ""
+  },
+  {
+    "name": "小米",
+    "description": "以手机、智能硬件和IoT平台为核心的互联网公司",
+    "logo_url": ""
+  },
+  {
+    "name": "拼多多",
+    "description": "中国最大的农产品上行平台和新电商平台",
+    "logo_url": ""
+  },
+  {
+    "name": "网易",
+    "description": "中国领先的互联网技术公司",
+    "logo_url": ""
+  },
+  {
+    "name": "比亚迪",
+    "description": "全球新能源汽车和电池技术领导者",
+    "logo_url": ""
+  },
+  {
+    "name": "蚂蚁集团",
+    "description": "数字支付和数字金融服务平台",
+    "logo_url": ""
+  },
+  {
+    "name": "快手",
+    "description": "领先的内容社区和社交平台",
+    "logo_url": ""
+  },
+  {
+    "name": "理想汽车",
+    "description": "中国领先的智能电动车制造商",
+    "logo_url": ""
+  },
+  {
+    "name": "蔚来",
+    "description": "全球化的智能电动汽车公司",
+    "logo_url": ""
+  },
+  {
+    "name": "小鹏汽车",
+    "description": "智能电动汽车公司，专注于自动驾驶技术",
+    "logo_url": ""
+  },
+  {
+    "name": "蚂蚁金服",
+    "description": "数字金融科技公司",
+    "logo_url": ""
+  },
+  {
+    "name": "OPPO",
+    "description": "全球领先的智能设备品牌",
+    "logo_url": ""
+  },
+  {
+    "name": "vivo",
+    "description": "全球知名的移动互联网智能终端公司",
+    "logo_url": ""
+  }
+]
+
